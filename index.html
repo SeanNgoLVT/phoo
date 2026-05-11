@@ -1,0 +1,820 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.1">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Pho Hai Duong · Authentic Vietnamese Restaurant · Annandale, VA&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="description" content="Pho Hai Duong — Authentic Vietnamese Restaurant in Annandale, Virginia. Serving handcrafted pho, vermicelli, summer rolls, and traditional dishes daily. View our full menu with updated prices." /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--gold: #B8922A;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--gold-lt: #D4AF62;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--cream: #F9F5EE;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--ink: #19130C;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--muted: #6A5840;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--red: #7A1818;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--border: rgba(184, 146, 42, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--card-bg: #ffffffcc;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--shadow-sm: 0 8px 20px rgba(0, 0, 0, 0.02), 0 2px 6px rgba(0, 0, 0, 0.05);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>html { scroll-behavior: smooth; scroll-padding-top: 90px; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--cream);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Jost', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>-webkit-font-smoothing: antialiased;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* ── NAVIGATION ── */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>nav {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: sticky;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 100;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 20px 52px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(249, 245, 238, 0.96);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(12px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>-webkit-backdrop-filter: blur(12px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.logo {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.12em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.logo em { color: var(--gold); font-style: normal; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-links {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>list-style: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-links a {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.18em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: color 0.25s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-links a:hover { color: var(--gold); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-order {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Jost', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.14em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 11px 28px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: transparent;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 0.25s;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-order:hover { background: var(--gold); color: #fff; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* ── HERO ── */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 52% 48%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 90vh;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-left {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 80px 60px 80px 52px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-right: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.eyebrow {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.3em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.eyebrow::before {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 0.5px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-shrink: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-h1 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: clamp(52px, 5.5vw, 76px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.04;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-h1 .italic { font-style: italic; color: var(--red); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-tagline {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-style: italic;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 36px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.02em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-desc {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.85;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 340px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-btns {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-dark {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Jost', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.15em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 15px 36px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--cream);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: background 0.25s;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-dark:hover { background: var(--red); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-link {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.05em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: color 0.25s;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-link::after { content: '→'; transition: transform 0.25s; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-link:hover { color: var(--gold); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-link:hover::after { transform: translateX(4px); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-meta {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 56px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding-top: 32px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(3, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.meta-item { padding-right: 24px; border-right: 0.5px solid var(--border); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.meta-item:nth-child(2) { padding: 0 24px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.meta-item:last-child { border-right: none; padding-left: 24px; padding-right: 0; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.meta-num {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 34px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.meta-num sup { font-size: 16px; color: var(--gold); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.meta-label {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.2em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* ── HERO RIGHT — stacked images ── */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-right {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-rows: 60% 40%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-img-main { position: relative; overflow: hidden; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-img-main img {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%; height: 100%; object-fit: cover; display: block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: slowZoom 14s ease-in-out infinite alternate;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: opacity 0.8s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-img-bottom {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 1fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-img-sm {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-right: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-img-sm:last-child { border-right: none; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-img-sm img {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%; height: 100%; object-fit: cover; display: block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: transform 0.6s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-img-sm:hover img { transform: scale(1.05); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.img-label {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>bottom: 0; left: 0; right: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 28px 16px 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(0deg, rgba(25,19,12,0.72) 0%, transparent 100%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.img-label span {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 400;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.04em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Steam */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.steam-wrap {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top: 18%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>left: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateX(-50%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.s {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 3px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,0.45);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: steamUp 2.6s ease-out infinite;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform-origin: bottom;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.s1 { height: 16px; animation-delay: 0s; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.s2 { height: 12px; animation-delay: 0.7s; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.s3 { height: 18px; animation-delay: 1.4s; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* ── FULL MENU SECTION (Integrated from original menu page) ── */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.full-menu-section {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 80px 52px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--cream);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.menu-hero {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.menu-hero h2 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.menu-hero p {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-style: italic;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* menu container with sidebar + grid */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.menu-container {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 1600px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.categories-sidebar {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex: 0 0 220px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: sticky;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top: 100px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-self: start;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 255, 255, 0.5);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(8px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 24px 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.categories-sidebar h3 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.2em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cat-list {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cat-btn {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: transparent;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Jost', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 13px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 400;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 8px 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 0.2s ease;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.02em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cat-btn:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--gold-lt);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateX(4px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cat-btn.active {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 2px 8px rgba(184,146,42,0.2);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.menu-items-area {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex: 1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.menu-section {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 56px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>scroll-margin-top: 100px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(12px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: opacity 0.5s ease, transform 0.4s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.menu-section.visible {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(0);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section-title-card {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 400;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom: 2px solid var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding-bottom: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.items-grid {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.menu-item-card {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 18px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 0.25s ease;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: var(--shadow-sm);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: baseline;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.menu-item-card:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(-4px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 18px 30px -12px rgba(0, 0, 0, 0.08);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-color: var(--gold-lt);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #fefcf8;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.item-info { flex: 1; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.item-name {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.item-price {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(184,146,42,0.08);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 4px 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-left: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>white-space: nowrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.item-desc {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.4;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.item-badge {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 9px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--cream);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 2px 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 50px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* About and other sections */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.about {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 1fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.about-img { position: relative; overflow: hidden; min-height: 440px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.about-img img {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%; height: 100%; object-fit: cover; display: block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.72;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: transform 0.8s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.about:hover .about-img img { transform: scale(1.03); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.about-img-overlay { position: absolute; inset: 0; background: rgba(25,19,12,0.28); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.about-text {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 72px 60px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.about-text .eyebrow { color: var(--gold); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.about-h2 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 42px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #F9F5EE;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 14px 0 22px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.about-body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.9;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: rgba(249,245,238,0.62);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 36px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-gold {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Jost', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.15em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 13px 32px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: transparent;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 0.25s;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-self: flex-start;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-gold:hover { background: var(--gold); color: #fff; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.info-row {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(3, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 52px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.info-cell {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 44px 40px 44px 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-right: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.info-cell:nth-child(2) { padding: 44px 40px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.info-cell:last-child { border-right: none; padding-left: 40px; padding-right: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.info-cell h4 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.25em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.info-cell p { font-size: 13px; line-height: 1.85; color: var(--muted); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.info-cell strong { font-weight: 500; color: var(--ink); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.gallery-strip {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 80px 52px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section-head {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: flex-end;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 52px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section-head .eyebrow { margin-bottom: 10px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section-title {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 42px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.see-all {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.15em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: color 0.25s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.see-all::after { content: '→'; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.see-all:hover { color: var(--gold); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.gallery-grid {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(4, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.gallery-item {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>aspect-ratio: 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.gallery-item img {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%; height: 100%; object-fit: cover; display: block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.85;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: transform 0.6s ease, opacity 0.4s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.gallery-item:hover img { transform: scale(1.07); opacity: 0.65; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.gallery-item-wide { grid-column: span 2; aspect-ratio: 2/1; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>footer {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 28px 52px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.foot-logo {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 17px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.1em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.foot-logo em { color: var(--gold); font-style: normal; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.foot-links { display: flex; gap: 32px; list-style: none; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.foot-links a { font-size: 11px; color: var(--muted); text-decoration: none; transition: color 0.2s; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.foot-links a:hover { color: var(--gold); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>footer p { font-size: 11px; color: var(--muted); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes slowZoom { from { transform: scale(1); } to { transform: scale(1.06); } }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes steamUp { 0% { opacity: 0; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-36px); } }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.reveal.visible { opacity: 1; transform: translateY(0); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 900px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>nav { padding: 16px 24px; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.nav-links { display: none; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero { grid-template-columns: 1fr; min-height: auto; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero-left { padding: 56px 24px; border-right: none; border-bottom: 0.5px solid var(--border); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero-right { height: 60vw; grid-template-rows: 100%; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero-img-bottom { display: none; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.full-menu-section { padding: 56px 24px; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.menu-container { flex-direction: column; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.categories-sidebar { position: relative; top: 0; margin-bottom: 24px; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.about { grid-template-columns: 1fr; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.about-img { min-height: 280px; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.about-text { padding: 48px 24px; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.info-row { grid-template-columns: 1fr; margin: 0 24px; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.info-cell { border-right: none; border-bottom: 0.5px solid var(--border); padding: 32px 0; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.info-cell:last-child { border-bottom: none; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.gallery-strip { padding: 56px 24px; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.gallery-grid { grid-template-columns: repeat(2, 1fr); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.gallery-item-wide { grid-column: span 1; aspect-ratio: 1; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>footer { padding: 24px; flex-direction: column; gap: 16px; text-align: center; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.foot-links { justify-content: center; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;a class="logo" href="#"&gt;PHO &lt;em&gt;HAI DUONG&lt;/em&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;ul class="nav-links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#menu-full"&gt;Menu&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#gallery"&gt;Gallery&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#about"&gt;Our Story&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#contact"&gt;Contact&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;a class="nav-order" href="https://anorder.online/r-21-pho-hai-duong-annandale" target="_blank" rel="noopener"&gt;Order Online&lt;/a&gt;</p>
+<p class="p1">&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- HERO SECTION (Main Page) --&gt;</p>
+<p class="p1">&lt;section class="hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero-left"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="eyebrow"&gt;Annandale, Virginia&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1 class="hero-h1"&gt;Authentic&lt;br&gt;&lt;span class="italic"&gt;Vietnamese&lt;/span&gt;&lt;br&gt;Soul&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="hero-tagline"&gt;Wonderful food for your special moments.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="hero-desc"&gt;Hand-crafted pho, vermicelli, and traditional dishes prepared daily using recipes passed through generations of Vietnamese chefs.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="hero-btns"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a class="btn-dark" href="#menu-full"&gt;View Our Menu&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a class="btn-link" href="#about"&gt;Our Story&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="hero-meta"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="meta-item"&gt;&lt;div class="meta-num"&gt;20&lt;sup&gt;+&lt;/sup&gt;&lt;/div&gt;&lt;div class="meta-label"&gt;Years Serving&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="meta-item"&gt;&lt;div class="meta-num"&gt;50&lt;sup&gt;+&lt;/sup&gt;&lt;/div&gt;&lt;div class="meta-label"&gt;Menu Items&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="meta-item"&gt;&lt;div class="meta-num"&gt;4.5&lt;sup&gt;★&lt;/sup&gt;&lt;/div&gt;&lt;div class="meta-label"&gt;Google Rating&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero-right"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="hero-img-main"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;img src="https://phohaiduong.com/images/slider/1.webp" alt="Signature pho bowl" id="heroMain" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="steam-wrap"&gt;&lt;span class="s s1"&gt;&lt;/span&gt;&lt;span class="s s2"&gt;&lt;/span&gt;&lt;span class="s s3"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="hero-img-bottom"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="hero-img-sm"&gt;&lt;img src="https://phohaiduong.com/images/slider/3.webp" alt="Fresh ingredients" /&gt;&lt;div class="img-label"&gt;&lt;span&gt;Fresh Daily&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="hero-img-sm"&gt;&lt;img src="https://phohaiduong.com/images/slider/4.webp" alt="Dining experience" /&gt;&lt;div class="img-label"&gt;&lt;span&gt;Dine In&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- INTEGRATED FULL MENU SECTION (price-accurate, logical categories) --&gt;</p>
+<p class="p1">&lt;section class="full-menu-section" id="menu-full"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="menu-hero reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Our Full Menu&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Authentic flavors • Fresh daily • Vietnamese soul&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="menu-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;aside class="categories-sidebar reveal"&gt;&lt;h3&gt;Categories&lt;/h3&gt;&lt;div class="cat-list" id="category-buttons"&gt;&lt;/div&gt;&lt;/aside&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="menu-items-area" id="menu-area"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- ABOUT SECTION --&gt;</p>
+<p class="p1">&lt;div class="about" id="about"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="about-img"&gt;&lt;img src="https://phohaiduong.com/images/about/home-about.webp" alt="Restaurant atmosphere" loading="lazy" /&gt;&lt;div class="about-img-overlay"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="about-text reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="eyebrow"&gt;Our Story&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2 class="about-h2"&gt;A Little&lt;br&gt;About Us&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="about-body"&gt;We are an innovative Vietnamese restaurant in Annandale, Virginia — promoting authentic cuisine and creating one-of-a-kind, mouth-watering dishes. Our flavors are constantly fresh and exciting, promising a wonderful dining experience on every occasion.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;a class="btn-gold" href="#menu-full"&gt;Explore the Menu&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- GALLERY SECTION --&gt;</p>
+<p class="p1">&lt;section class="gallery-strip" id="gallery"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section-head reveal"&gt;&lt;div&gt;&lt;div class="eyebrow"&gt;Food Gallery&lt;/div&gt;&lt;h2 class="section-title"&gt;Good Food Is Our Passion&lt;/h2&gt;&lt;/div&gt;&lt;a class="see-all" href="https://phohaiduong.com/gallery" target="_blank"&gt;View all&lt;/a&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="gallery-grid reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="gallery-item gallery-item-wide"&gt;&lt;img src="https://phohaiduong.com/images/gallery/1.webp" alt="Gallery 1" loading="lazy" /&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="gallery-item"&gt;&lt;img src="https://phohaiduong.com/images/gallery/2.webp" alt="Gallery 2" loading="lazy" /&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="gallery-item"&gt;&lt;img src="https://phohaiduong.com/images/gallery/3.webp" alt="Gallery 3" loading="lazy" /&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="gallery-item"&gt;&lt;img src="https://phohaiduong.com/images/gallery/5.webp" alt="Gallery 5" loading="lazy" /&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="gallery-item"&gt;&lt;img src="https://phohaiduong.com/images/gallery/6.webp" alt="Gallery 6" loading="lazy" /&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="gallery-item gallery-item-wide"&gt;&lt;img src="https://phohaiduong.com/images/gallery/7.webp" alt="Gallery 7" loading="lazy" /&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- INFO ROW --&gt;</p>
+<p class="p1">&lt;div class="info-row reveal" id="contact"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="info-cell"&gt;&lt;h4&gt;Hours&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;Mon – Sat&lt;/strong&gt;&lt;br&gt;9:00 am – 8:30 pm&lt;br&gt;&lt;br&gt;&lt;strong&gt;Sunday&lt;/strong&gt;&lt;br&gt;9:00 am – 7:30 pm&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="info-cell"&gt;&lt;h4&gt;Location&lt;/h4&gt;&lt;p&gt;4231 Markham St&lt;br&gt;Annandale, VA 22003&lt;br&gt;(In Seoul Plaza)&lt;br&gt;&lt;br&gt;&lt;strong&gt;&lt;a href="tel:7032561253" style="color:var(--ink);text-decoration:none;"&gt;703-256-1253&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="info-cell"&gt;&lt;h4&gt;Order &amp;amp; Visit&lt;/h4&gt;&lt;p&gt;Walk-ins always welcome.&lt;br&gt;Online ordering available&lt;br&gt;for pickup and delivery.&lt;br&gt;&lt;br&gt;&lt;strong&gt;&lt;a href="https://anorder.online/r-21-pho-hai-duong-annandale" target="_blank" style="color:var(--ink);text-decoration:none;"&gt;Order Online →&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;a class="foot-logo" href="#"&gt;PHO &lt;em&gt;HAI DUONG&lt;/em&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;ul class="foot-links"&gt;&lt;li&gt;&lt;a href="https://www.facebook.com/phohaiduong" target="_blank"&gt;Facebook&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.yelp.com/biz/pho-hai-duong-annandale" target="_blank"&gt;Yelp&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://anorder.online/r-21-pho-hai-duong-annandale" target="_blank"&gt;Order Online&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p&gt;© Pho Hai Duong · Annandale, VA&lt;/p&gt;</p>
+<p class="p1">&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Complete menu data (price-accurate from official menu)</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const menuData = [</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Phở Noodle Soup", name: "Phở Hải Dương Đặc Biệt", price: "$15.95", desc: "Meatball, brisket, tendon, tripe" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Phở Noodle Soup", name: "Tái, Nạm, Gầu, Gân, Sách", price: "$15.95", desc: "Steak, flank, fatty brisket, tendon, tripe" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Phở Noodle Soup", name: "Tái, Nạm", price: "$15.95", desc: "Eye round steak &amp; well-done flank" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Phở Noodle Soup", name: "Phở Đồ Biển", price: "S $14.95 / L $15.95", desc: "Shrimp, squid, fish balls" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Phở Noodle Soup", name: "Phở Chay", price: "$14.95", desc: "Vegetarian pho, vegetable broth" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Appetizers", name: "Gỏi Cuốn – Summer Roll", price: "$6.95", desc: "2 rolls, shrimp &amp; peanut sauce" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Appetizers", name: "Chả Giò – Crispy Spring Rolls", price: "$6.95", desc: "2 rolls pork &amp; shrimp" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Appetizers", name: "Bò Lúc Lắc", price: "$19.95", desc: "Grilled beef cubes" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "House Specials", name: "Bánh Xèo", price: "$15.95", desc: "Vietnamese crispy crepe with shrimp &amp; pork" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "House Specials", name: "Bún Bò Huế", price: "$15.95", desc: "Spicy beef noodle soup" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "House Specials", name: "Mì Xào Dòn", price: "$18.95", desc: "Crispy fried noodles" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Bún (Vermicelli)", name: "Bún Thịt Nướng", price: "$14.95", desc: "Grilled pork vermicelli" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Bún (Vermicelli)", name: "Bún Hải Dương", price: "$17.95", desc: "Combination grilled pork, spring roll &amp; shredded pork" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Bún (Vermicelli)", name: "Bún Bò Nướng", price: "$15.95", desc: "Grilled beef vermicelli" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Cơm (Rice Dishes)", name: "Cơm Tấm Đặc Biệt", price: "$16.95", desc: "Crushed rice with pork chop, shredded pork, egg quiche" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Cơm (Rice Dishes)", name: "Cơm Bò Nướng", price: "$15.95", desc: "Grilled beef with steamed rice" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Cơm (Rice Dishes)", name: "Cơm Chiên Dương Châu", price: "$17.95", desc: "Combination fried rice" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Hủ Tiếu - Mì (Noodle Soups)", name: "Hủ Tiếu Nam Vang", price: "$14.95", desc: "Clear noodle, pork, shrimp, quail egg" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Hủ Tiếu - Mì (Noodle Soups)", name: "Mì Đồ Biển", price: "$14.95", desc: "Seafood egg noodle soup" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Vegetarian", name: "Bánh Xèo Chay", price: "$15.95", desc: "Vegan crispy crepe with tofu" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Vegetarian", name: "Phở Chay", price: "S $13.95 / L $14.95", desc: "Vegetarian pho" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Bánh Mì", name: "Thịt Nướng (Grilled Pork)", price: "$8.95", desc: "With pickled vegetables, cilantro" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Bánh Mì", name: "Đậu Hũ Chiên (Tofu)", price: "$8.95", desc: "Lemongrass tofu sandwich" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Beverages", name: "Cà Phê Sữa Đá", price: "$6.95", desc: "Vietnamese iced coffee" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Beverages", name: "Trà Thái", price: "$6.95", desc: "Thai tea" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Beers", name: "Heineken / Budweiser", price: "$4.50", desc: "" },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>{ category: "Beers", name: "Tiger / Corona", price: "$5.50", desc: "" }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>const categoryOrder = ["Phở Noodle Soup", "Appetizers", "House Specials", "Bún (Vermicelli)", "Cơm (Rice Dishes)", "Hủ Tiếu - Mì (Noodle Soups)", "Vegetarian", "Bánh Mì", "Beverages", "Beers"];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>function groupMenu() { const map = new Map(); menuData.forEach(item =&gt; { if (!map.has(item.category)) map.set(item.category, []); map.get(item.category).push(item); }); return map; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>function renderFullMenu() {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const grouped = groupMenu();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const menuArea = document.getElementById('menu-area');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const catContainer = document.getElementById('category-buttons');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (!menuArea) return;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let btns = '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>categoryOrder.forEach(cat =&gt; { if (grouped.has(cat)) btns += `&lt;button class="cat-btn" data-category="${cat.replace(/\s/g, '')}"&gt;${cat}&lt;/button&gt;`; });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>catContainer.innerHTML = btns;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let sections = '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>categoryOrder.forEach(cat =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const items = grouped.get(cat);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!items) return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>sections += `&lt;div class="menu-section" id="section-${cat.replace(/\s/g, '')}" data-category="${cat}"&gt;&lt;div class="section-title-card"&gt;${cat}&lt;/div&gt;&lt;div class="items-grid"&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>items.forEach(item =&gt; { sections += `&lt;div class="menu-item-card"&gt;&lt;div class="item-info"&gt;&lt;div class="item-name"&gt;${item.name}${item.desc &amp;&amp; item.desc.includes('Vegetarian') ? '&lt;span class="item-badge"&gt;Veg&lt;/span&gt;' : ''}&lt;/div&gt;${item.desc ? `&lt;div class="item-desc"&gt;${item.desc}&lt;/div&gt;` : ''}&lt;/div&gt;&lt;div class="item-price"&gt;${item.price}&lt;/div&gt;&lt;/div&gt;`; });</p>
+<p class="p1"><span class="Apple-converted-space">      </span>sections += `&lt;/div&gt;&lt;/div&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>menuArea.innerHTML = sections;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const sectionsEl = document.querySelectorAll('.menu-section');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const observer = new IntersectionObserver((entries) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>entries.forEach(entry =&gt; { if (entry.isIntersecting) { entry.target.classList.add('visible'); const catName = entry.target.getAttribute('data-category'); if (catName) { document.querySelectorAll('.cat-btn').forEach(btn =&gt; { if (btn.getAttribute('data-category') === catName.replace(/\s/g, '')) btn.classList.add('active'); else btn.classList.remove('active'); }); } } });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}, { threshold: 0.2 });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>sectionsEl.forEach(s =&gt; observer.observe(s));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.querySelectorAll('.cat-btn').forEach(btn =&gt; { btn.addEventListener('click', (e) =&gt; { const target = document.getElementById(`section-${e.currentTarget.getAttribute('data-category')}`); if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }); });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (sectionsEl.length) sectionsEl[0].classList.add('visible');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Hero crossfade</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const slides = ['https://phohaiduong.com/images/slider/1.webp', 'https://phohaiduong.com/images/slider/2.webp', 'https://phohaiduong.com/images/slider/5.webp'];</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let idx = 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const heroMain = document.getElementById('heroMain');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (heroMain) setInterval(() =&gt; { heroMain.style.opacity = '0'; setTimeout(() =&gt; { idx = (idx + 1) % slides.length; heroMain.src = slides[idx]; heroMain.style.opacity = '1'; }, 800); }, 5500);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Scroll reveal</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const revealEls = document.querySelectorAll('.reveal');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const revealObserver = new IntersectionObserver((entries) =&gt; { entries.forEach((entry, i) =&gt; { if (entry.isIntersecting) { setTimeout(() =&gt; entry.target.classList.add('visible'), i * 80); revealObserver.unobserve(entry.target); } }); }, { threshold: 0.12 });</p>
+<p class="p1"><span class="Apple-converted-space">  </span>revealEls.forEach(el =&gt; revealObserver.observe(el));</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>renderFullMenu();</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
